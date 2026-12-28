@@ -1,0 +1,69 @@
+.inventory-chart {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.inventory-chart-header {
+  margin-bottom: 20px;
+}
+
+.inventory-chart-header h2 {
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 650;
+  margin-bottom: 5px;
+}
+
+.inventory-chart-header p {
+  color: #111827;
+  font-size: 13px;
+}
+
+.inventory-chart-container {
+  width: 100%;
+  height: 290px;
+}
+
+.inventory-empty-state {
+  height: 290px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.inventory-empty-state p {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .inventory-chart {
+    padding: 18px;
+  }
+
+  .inventory-chart-container {
+    height: 260px;
+  }
+
+  .inventory-empty-state {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .inventory-chart {
+    padding: 15px;
+  }
+
+  .inventory-chart-header h2 {
+    font-size: 16px;
+  }
+}

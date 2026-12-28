@@ -1,0 +1,41 @@
+.Login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3f4f8;
+    padding: 20px;
+}
+
+.Login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.Login-card h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #292943;
+    margin-bottom: 10px;
+}
+
+.Login-card h3 {
+    text-align: center;
+    color: #555577;
+    margin-bottom: 30px;
+}
+
+.Login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-error {
+    color: #d32f2f;
+    font-size: 14px;
+}

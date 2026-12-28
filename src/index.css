@@ -1,0 +1,401 @@
+@import "tailwindcss";
+
+:root,
+:root[data-theme="light"] {
+  --app-background: #f3f4f6;
+  --app-card: #ffffff;
+  --app-text: #111827;
+  --app-muted: #6b7280;
+  --app-border: #e5e7eb;
+  --app-sidebar: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  --app-background: #111827;
+  --app-card: #1f2937;
+  --app-text: #f9fafb;
+  --app-muted: #d1d5db;
+  --app-border: #374151;
+  --app-sidebar: #1f2937;
+  --text-h: #f9fafb;
+  --text: #d1d5db;
+  --bg: #111827;
+  --border: #374151;
+}
+
+:root[data-theme="dark"] body {
+  background: var(--app-background);
+}
+
+:root[data-theme="dark"] .app-header,
+:root[data-theme="dark"] .sidebar,
+:root[data-theme="dark"] .profile-card,
+:root[data-theme="dark"] .profile-summary-card,
+:root[data-theme="dark"] .profile-details-card,
+:root[data-theme="dark"] .orders-table-container,
+:root[data-theme="dark"] .order-details-card,
+:root[data-theme="dark"] .comic-card,
+:root[data-theme="dark"] .comic-form,
+:root[data-theme="dark"] .comic-delete-dialog,
+:root[data-theme="dark"] .comic-details-dialog {
+  background: var(--app-card);
+  border-color: var(--app-border);
+  color: var(--app-text);
+}
+
+:root[data-theme="dark"] .header-title h1,
+:root[data-theme="dark"] .profile-summary-copy h1,
+:root[data-theme="dark"] .profile-details-card h2,
+:root[data-theme="dark"] .settings-section-heading h2,
+:root[data-theme="dark"] .header-title h1,
+:root[data-theme="dark"] .user-email,
+:root[data-theme="dark"] .sidebar-brand h1,
+:root[data-theme="dark"] .sidebar-nav-link,
+:root[data-theme="dark"] .h1,
+:root[data-theme="dark"] .section-heading h2,
+:root[data-theme="dark"] .dashboard-heading h1,
+:root[data-theme="dark"] .comic-books-header h2,
+:root[data-theme="dark"] .dashboard-empty-state h2 {
+  color: var(--app-text);
+}
+
+:root[data-theme="dark"] .section-heading p,
+:root[data-theme="dark"] .dashboard-empty-state p,
+:root[data-theme="dark"] .dashboard-loading {
+  color: #d1d5db;
+}
+
+:root[data-theme="dark"] .comic-form h3,
+:root[data-theme="dark"] .comic-form-field label {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .comic-form-field input,
+:root[data-theme="dark"] .comic-form-field select,
+:root[data-theme="dark"] .comic-form-field textarea {
+  background: #ffffff;
+  color: #000000;
+  border-color: #d1d5db;
+}
+
+:root[data-theme="dark"] .comic-form-field input::placeholder,
+:root[data-theme="dark"] .comic-form-field textarea::placeholder {
+  color: #6b7280;
+}
+
+:root[data-theme="dark"] .comic-books-page,
+:root[data-theme="dark"] .comic-books-header p,
+:root[data-theme="dark"] .comic-books-page > p,
+:root[data-theme="dark"] .comic-books-page > p:has(+ .comic-list-container),
+:root[data-theme="dark"] .comic-books-page > p:has(+ .comic-empty-state) {
+  color: var(--app-text);
+}
+
+:root[data-theme="dark"] .comic-search input,
+:root[data-theme="dark"] .comic-filters select {
+  background: var(--app-card);
+  color: var(--app-text);
+  border-color: var(--app-border);
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] .comic-search input::placeholder {
+  color: var(--app-muted);
+}
+
+:root[data-theme="dark"] .comic-list-container,
+:root[data-theme="dark"] .comic-empty-state {
+  background: var(--app-card);
+  border-color: var(--app-border);
+  color: var(--app-text);
+  box-shadow: none;
+}
+
+:root[data-theme="dark"] .comic-list-title,
+:root[data-theme="dark"] .comic-empty-state h3 {
+  color: var(--app-text);
+}
+
+:root[data-theme="dark"] .comic-table thead {
+  background: #4b5563;
+}
+
+:root[data-theme="dark"] .comic-table th {
+  color: #ffffff;
+  border-bottom-color: #6b7280;
+}
+
+:root[data-theme="dark"] .comic-table td {
+  color: var(--app-text);
+  border-bottom-color: var(--app-border);
+}
+
+:root[data-theme="dark"] .comic-table tbody tr:hover {
+  background: #374151;
+}
+
+:root[data-theme="dark"] .comic-title-cell strong {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .stat-card,
+:root[data-theme="dark"] .inventory-chart,
+:root[data-theme="dark"] .recent-orders,
+:root[data-theme="dark"] .quick-action-card,
+:root[data-theme="dark"] .dashboard-loading,
+:root[data-theme="dark"] .dashboard-empty-state {
+  background: var(--app-card);
+  border-color: var(--app-border);
+  color: var(--app-text);
+  box-shadow: none;
+}
+
+:root[data-theme="dark"] .stat-card h3,
+:root[data-theme="dark"] .stat-card .stat-title,
+:root[data-theme="dark"] .stat-card .stat-description,
+:root[data-theme="dark"] .inventory-chart-header h2,
+:root[data-theme="dark"] .inventory-chart-header p,
+:root[data-theme="dark"] .inventory-empty-state p,
+:root[data-theme="dark"] .recent-orders-header h2,
+:root[data-theme="dark"] .recent-orders-header p,
+:root[data-theme="dark"] .recent-orders td,
+:root[data-theme="dark"] .recent-orders th,
+:root[data-theme="dark"] .recent-orders tbody td,
+:root[data-theme="dark"] .recent-orders .order-id,
+:root[data-theme="dark"] .recent-orders .order-customer,
+:root[data-theme="dark"] .recent-orders .order-date,
+:root[data-theme="dark"] .recent-orders .order-total,
+:root[data-theme="dark"] .quick-action-card h3,
+:root[data-theme="dark"] .quick-action-card p,
+:root[data-theme="dark"] .dashboard-empty-state h2,
+:root[data-theme="dark"] .dashboard-empty-state p {
+  color: var(--app-text);
+}
+
+:root[data-theme="dark"] .dashboard,
+:root[data-theme="dark"] .dashboard-heading,
+:root[data-theme="dark"] .dashboard-heading h1,
+:root[data-theme="dark"] .dashboard-heading p,
+:root[data-theme="dark"] .section-heading h2,
+:root[data-theme="dark"] .section-heading p,
+:root[data-theme="dark"] .quick-actions,
+:root[data-theme="dark"] .quick-actions-header h2,
+:root[data-theme="dark"] .quick-actions-header p,
+:root[data-theme="dark"] .inventory-chart,
+:root[data-theme="dark"] .inventory-chart-header h2,
+:root[data-theme="dark"] .inventory-chart-header p,
+:root[data-theme="dark"] .recent-orders,
+:root[data-theme="dark"] .recent-orders-header h2,
+:root[data-theme="dark"] .recent-orders-header p,
+:root[data-theme="dark"] .recent-orders td,
+:root[data-theme="dark"] .recent-orders th,
+:root[data-theme="dark"] .recent-orders .order-id,
+:root[data-theme="dark"] .recent-orders .order-customer,
+:root[data-theme="dark"] .recent-orders .order-date,
+:root[data-theme="dark"] .recent-orders .order-total {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .recent-orders-table .order-id,
+:root[data-theme="dark"] .recent-orders-table .order-customer,
+:root[data-theme="dark"] .recent-orders-table .order-date,
+:root[data-theme="dark"] .recent-orders-table .order-total {
+  color: #ffffff !important;
+}
+
+:root[data-theme="dark"] .orders-table-container,
+:root[data-theme="dark"] .orders-table {
+  background: var(--app-card);
+  color: var(--app-text);
+  border-color: var(--app-border);
+}
+
+:root[data-theme="dark"] .orders-table caption,
+:root[data-theme="dark"] .orders-table td,
+:root[data-theme="dark"] .orders-table th,
+:root[data-theme="dark"] .orders-description,
+:root[data-theme="dark"] .orders-page,
+:root[data-theme="dark"] .orders-page .h1 {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .orders-table th {
+  background: #4b5563;
+  border-bottom-color: #6b7280;
+}
+
+:root[data-theme="dark"] .orders-table td {
+  border-bottom-color: var(--app-border);
+}
+
+:root[data-theme="dark"] .orders-table tbody tr:hover {
+  background: #374151;
+}
+
+:root[data-theme="dark"] .recharts-text,
+:root[data-theme="dark"] .recharts-cartesian-axis-tick-value,
+:root[data-theme="dark"] .recharts-legend-item-text,
+:root[data-theme="dark"] .recharts-tooltip-label,
+:root[data-theme="dark"] .recharts-tooltip-item {
+  fill: #ffffff;
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .recent-orders-header,
+:root[data-theme="dark"] .inventory-chart-header {
+  border-color: var(--app-border);
+}
+
+:root[data-theme="dark"] .recent-orders th {
+  background: #4b5563;
+  color: #ffffff;
+  border-bottom-color: #6b7280;
+}
+
+:root[data-theme="dark"] .recent-orders td {
+  border-bottom-color: var(--app-border);
+}
+
+:root[data-theme="dark"] .recent-orders tbody tr:hover {
+  background: #374151;
+}
+
+:root[data-theme="dark"] .quick-action-card:hover {
+  background: #374151;
+}
+
+:root[data-theme="dark"] .stat-card .stat-icon.icon-blue {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+
+:root[data-theme="dark"] .stat-card .stat-icon.icon-green {
+  background: #14532d;
+  color: #86efac;
+}
+
+:root[data-theme="dark"] .stat-card .stat-icon.icon-orange {
+  background: #7c4a03;
+  color: #fdba74;
+}
+
+:root[data-theme="dark"] .stat-card .stat-icon.icon-purple {
+  background: #581c87;
+  color: #d8b4fe;
+}
+
+:root[data-theme="dark"] .stat-card .stat-icon svg {
+  color: currentColor;
+  stroke: currentColor;
+}
+
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}

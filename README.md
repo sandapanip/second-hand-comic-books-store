@@ -1,32 +1,47 @@
-# React + TypeScript + Vite
+# Second-hand Comic Book Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A collaborative web application developed as a four-member group project for the Frontend Development course at Turku University of Applied Sciences (TUAS), Finland.
 
-Currently, two official plugins are available:
+The application provides an online store experience for browsing second-hand comic books, managing customers, and creating and managing orders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Features
 
-## React Compiler
+- Comic book catalogue management.
+- Customer management.
+- Order creation and management.
+- Comic book selection and order calculations.
+- Order status management.
+- Dashboard and user authentication.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the Oxlint configuration
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Supabase
+- Git and GitLab
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## My Role – Order Management
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+My main responsibility was developing the Order Management functionality.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+My contributions included:
+
+- Implemented order creation and management functionality.
+- Worked on selecting comic books for customer orders.
+- Developed order calculations and total price handling.
+- Implemented order status management.
+- Created and maintained order-related components and services.
+- Collaborated with team members through Git and GitLab.
+
+## Project Details
+
+- **Project type:** University group project
+- **Team size:** 4 members
+- **Course:** Frontend Development
+- **Institution:** Turku University of Applied Sciences (TUAS)
+
+## Acknowledgement
+
+This project was developed collaboratively by a team of four students. This repository is a separate portfolio copy that highlights my individual contributions while acknowledging the teamwork involved in completing the application.
